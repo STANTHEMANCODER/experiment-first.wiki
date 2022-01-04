@@ -1,0 +1,4 @@
+Welcome to the experiment-first wiki!
+This is my first GitHub project!
+Please don't judge, I know it's simple but I'm learning!
+:)
